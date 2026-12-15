@@ -69,3 +69,11 @@
 .legal a:hover {
   color: #fff;
 }
+
+/* Sous 900px la barre de réseaux flotte en bas de l'écran : on garde de la place
+   pour qu'elle ne recouvre pas les liens légaux en fin de page. */
+@media (max-width: 900px) {
+  .footer {
+    padding-bottom: 96px;
+  }
+}
