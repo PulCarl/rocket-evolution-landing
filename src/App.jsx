@@ -7,7 +7,6 @@ import Marquee from "./components/Marquee.jsx";
 import Method from "./components/Method.jsx";
 import Coaches from "./components/Coaches.jsx";
 import Results from "./components/Results.jsx";
-import Videos from "./components/Videos.jsx";
 import CtaBlock from "./components/CtaBlock.jsx";
 import Footer from "./components/Footer.jsx";
 import fennecBallBoost from "./assets/images/fennecballboost.webp";
@@ -28,7 +27,6 @@ export default function App() {
         <Method />
         <Coaches />
         <Results />
-        <Videos />
         <CtaBlock />
       </main>
       <Footer />

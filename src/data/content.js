@@ -142,10 +142,6 @@ export const resultsStats = [
   },
 ];
 
-// Les dernières vidéos vivent dans videos.json (pas ici) : ce fichier est mis à
-// jour automatiquement par .github/workflows/sync-videos.yml, qui interroge le
-// flux RSS public de la chaîne toutes les 6h. Voir scripts/sync-videos.mjs.
-
 // Les témoignages vivent dans testimonials.json (pas ici) : ce fichier est mis à
 // jour automatiquement par .github/workflows/sync-testimonials.yml, qui récupère
 // les avis approuvés (réaction ✅ d'un coach) depuis un salon Discord dédié.
